@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Demo e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara528
+          ./bin/ara528 demo
+          ./bin/ara528 receita bolo --porcoes 12
+          ./bin/ara528 converter 2 xicara ml
+          ./bin/ara528 grafico /tmp/grafico-528.svg
+          diff assets/grafico.svg /tmp/grafico-528.svg
