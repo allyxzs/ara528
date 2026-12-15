@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<rect width="720" height="300" fill="#fdf6e3"/>
+<text x="36" y="42" font-family="Georgia,serif" font-size="22" fill="#5b3a1e">Custo do cardápio de exemplo</text>
+<text x="36" y="66" font-family="Georgia,serif" font-size="14" fill="#555">total estimado R$ 42.73 pelos preços digitados nas receitas</text>
+<text x="36" y="112" font-family="Georgia,serif" font-size="15" fill="#222">Bolo de fubá (12 porções)</text>
+<rect x="300" y="96" width="347" height="22" rx="3" fill="#b5651d"/>
+<text x="655" y="112" font-family="Georgia,serif" font-size="15" fill="#222">R$ 15.18</text>
+<text x="36" y="164" font-family="Georgia,serif" font-size="15" fill="#222">Arroz soltinho (8 porções)</text>
+<rect x="300" y="148" width="270" height="22" rx="3" fill="#7a4a21"/>
+<text x="578" y="164" font-family="Georgia,serif" font-size="15" fill="#222">R$ 11.81</text>
+<text x="36" y="216" font-family="Georgia,serif" font-size="15" fill="#222">Salada de grão-de-bico (4 porções)</text>
+<rect x="300" y="200" width="360" height="22" rx="3" fill="#588157"/>
+<text x="668" y="216" font-family="Georgia,serif" font-size="15" fill="#222">R$ 15.74</text>
+<text x="36" y="280" font-family="Georgia,serif" font-size="12" fill="#777">ARA 528 Culinária — preços seus, sem cotação ao vivo.</text>
+</svg>
