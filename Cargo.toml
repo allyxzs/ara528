@@ -1,0 +1,18 @@
+[package]
+name = "ara528"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 528 Culinária — receitas, cardápios e lista de compras locais, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara528"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara528"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
