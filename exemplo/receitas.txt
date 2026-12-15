@@ -1,0 +1,42 @@
+# ARA 528 — receitas de exemplo (edite à vontade, é um arquivo seu)
+# Formato: receita/porcoes/tempo, ingrediente: <qtd> <unidade> <nome> | <preço R$ por kg, litro ou unidade>
+# Unidades: g, kg, ml, l, xicara (240 ml), colher_sopa (15 ml), colher_cha (5 ml), unidade
+
+receita: Bolo de fubá
+porcoes: 8
+tempo: 50
+ingrediente: 300 g fubá | 8.00
+ingrediente: 200 g açúcar | 5.00
+ingrediente: 3 unidade ovos | 1.20
+ingrediente: 240 ml leite | 6.00
+ingrediente: 120 ml óleo | 9.00
+ingrediente: 15 g fermento em pó | 40.00
+passo: Bata ovos, açúcar, leite e óleo.
+passo: Junte o fubá e o fermento, misture sem bater demais.
+passo: Asse a 180 °C por cerca de 35 minutos.
+
+receita: Arroz soltinho
+porcoes: 4
+tempo: 25
+ingrediente: 320 g arroz | 7.00
+ingrediente: 720 ml água
+ingrediente: 1 unidade cebola | 1.50
+ingrediente: 2 unidade dentes de alho | 0.40
+ingrediente: 30 ml azeite | 45.00
+ingrediente: 5 g sal | 3.00
+passo: Refogue cebola e alho no azeite.
+passo: Junte o arroz, a água quente e o sal.
+passo: Cozinhe em fogo baixo com a tampa entreaberta.
+
+receita: Salada de grão-de-bico
+porcoes: 4
+tempo: 20
+ingrediente: 400 g grão-de-bico cozido | 18.00
+ingrediente: 1 unidade cebola | 1.50
+ingrediente: 2 unidade tomates | 2.00
+ingrediente: 45 ml azeite | 45.00
+ingrediente: 1 unidade limão | 1.00
+ingrediente: 5 g sal | 3.00
+passo: Pique cebola e tomates.
+passo: Misture tudo e tempere com azeite, limão e sal.
+passo: Deixe descansar 10 minutos antes de servir.
